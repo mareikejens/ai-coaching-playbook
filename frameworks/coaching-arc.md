@@ -20,6 +20,7 @@ Use it as a default, not a script. Shorter engagements (three sessions) compress
 - **Use their real work.** Never a demo task. The first use case should come from the intake survey.
 - **Living recap doc.** Keep one deck or doc per coachee: journey, concepts, their setup. Update after each session so they skim it instead of re-asking.
 - **Backlog, not a curriculum.** After session 2, pick from a backlog of what their week surfaces (meeting agendas, performance reviews, research, team AI policy...).
+- **Keep session 1 light and session 2 close.** First sessions were repeatedly "too much at once". Leave out what isn't needed for the next build step, and hold session 2 within a week. Later gaps of two to four weeks work; longer ones erase what was learned.
 - **Hand over ownership early.** By session 6 they lead. If they can't, the arc failed, not them.
 
 ## Session 1 agenda

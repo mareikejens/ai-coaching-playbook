@@ -19,6 +19,9 @@ From about 20 one-to-one coaching engagements and one workshop cohort in 2026, m
 | **Fear of unseen permissions** | "I don't code, it might do more than I can control." | Approval gates: simplest plan first, nothing sent without a human. Show where permissions live. Skipping the coding tools is fine for most people. |
 | **Time scarcity** | A client "kidnaps" the time block. Sessions get cut to 30 minutes. | Homework under 30 minutes. Build in the session, not between sessions. Keep gaps under two weeks: after three weeks, skills are gone from memory. |
 | **Perfectionism** | Wants pixel-exact slides, rejects 90% output. | Pick use cases where 80% is a win. Be honest about what AI is still bad at (see below), so perfectionists don't burn out on the wrong task. |
+| **Disillusioned before starting** | "What do I even need this for?" Too many tools feel like a ring of 15 car keys, the newsletter flood overwhelms. | Don't sell AI. Start with their most annoying recurring task and one tool. |
+| **Guilt about "cheating"** | Using AI for private things, like kids' homework, feels like something you can't say out loud. | Normalise it. Private, low-stakes use is the best training ground before taking it into the organisation. |
+| **Unease when the AI takes control** | Watching it click through the browser feels like a self-driving car. | Set it to ask before every step at first. Watch it work until you trust it, then loosen. |
 | **Status pressure** | "I need to be able to talk about agents." "I want to be a thought leader." | Valid motive. Channel it into one real build they can talk about from experience. |
 | **Cost and tool fatigue** | Every add-on is another subscription. | Do the most with one paid tool. Add a second only for a clear reason (e.g. compliance). |
 
@@ -31,7 +34,12 @@ From about 20 one-to-one coaching engagements and one workshop cohort in 2026, m
 - **"If it's specific enough for Zapier, automate it. If it's fuzzy, it's a skill."** Removes the false belief that skills must be perfectly repeatable.
 - **The AI helps design its own setup.** When the model asks "should this go in your global file?", people realise they can ask it how to organise their context.
 - **Knowing the limits.** Explaining that language models string words together and can't really see a slide or reliably calculate gave people permission to stop forcing those tasks.
-- **Voice input.** "Much faster than typing." Once people dictate, the context they give gets much richer.
+- **The AI mirroring something true.** When the model, reading their new context files, describes them accurately, the files suddenly feel real. Ask "who am I?" right after writing them.
+- **The AI admitting gaps.** A briefing skill that flagged what it couldn't find earned more trust than a polished one. Build "say what you don't know" into every skill.
+- **Skills are verbs, projects are topics.** A simpler version of the project vs. skill distinction.
+- **The portable setup as personal insurance.** One coachee, a climber, called her context files her "harness": worth gold if her current tool disappears in four months.
+- **Plain analogies for technical bits.** An API key as a prepaid wall socket got a non-coder through her first working automation.
+- **Voice input.** "Much faster than typing." Once people dictate, the context they give gets much richer. (See the caveat on languages below.)
 - **Something surviving a move.** A skill migrated from one tool to another with its tone intact showed that context is portable.
 
 ## 3. What didn't land
@@ -42,12 +50,17 @@ From about 20 one-to-one coaching engagements and one workshop cohort in 2026, m
 - **Scheduled automations, early on.** They failed when the person didn't yet trust the underlying skill, or when the computer had to be on.
 - **AI-drafted outreach that sounds sterile.** Some people prefer their own template plus manual edits. That's fine.
 - **Setup friction eating the session.** Team-plan admin settings, missing paid plans, connectors needing an app restart. Check access before the session.
-- **Too much too fast.** "You take big bites." Plan about 30% more time than you think, or an intensive start (e.g. a half-day) to get past the first frustration.
+- **Too much too fast.** "You take big bites." Session 1 in particular was "a bit much at once" more than once. Plan about 30% more time than you think, keep session 1 light, and offer the second session within a week. An intensive start (e.g. a half-day) also helps get past the first frustration.
+- **Dictation in German or mixed languages.** It worked far worse than in English for several people, and some simply prefer typing. Test it in their language before recommending it.
+- **Over-engineered solutions.** Code for meeting notes, or remote-controlling a computer to fill an app with no connector. If the simple route works, take it.
+- **Busy slides.** "Less is more." Coaching material should be calmer than conference slides.
 
 ## 4. Homework
 
 - Gets done: homework tied to a live, personal need (a decision they're facing, an email they must write).
 - Stalls: homework that needs a paid upgrade or a new tool, and generic exploration ("explore feature X").
+- The typical rhythm: a burst of work right after a session, then nothing for weeks, then some practice just before the next one ("like flute practice before the teacher comes"). Plan for it rather than fight it: the session itself is where most building happens.
+- A clear homework checklist is what people say keeps them going.
 - Analytical people over-deliver on setup (folders, templates nobody needs) when they're stuck on the real task. Ask what they built and why.
 
 ## 5. Rules that held up
@@ -65,8 +78,12 @@ From about 20 one-to-one coaching engagements and one workshop cohort in 2026, m
 11. Never let AI send, pay or delete on its own. Drafts only.
 12. Label AI-written content in shared tools.
 13. Practise agents on low-stakes personal tasks first.
-14. Use AI to check your own biases, e.g. re-read rejected applications with a devil's-advocate persona.
-15. Run a short weekly review: what should become a skill, what should become an automation, what should I stop doing?
+14. Do it by hand first, then automate.
+15. Never trust the first output. Ask it to challenge you: models tend to agree with you.
+16. Pay with money, not with your data: use a paid plan and switch off training.
+17. Review your context files once a month.
+18. Use AI to check your own biases, e.g. re-read rejected applications with a devil's-advocate persona.
+19. Run a short weekly review: what should become a skill, what should become an automation, what should I stop doing?
 
 ## 6. For the coach
 
