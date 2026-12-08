@@ -7,7 +7,7 @@ submission as a response in a private Google Form that it creates for you.
 ```
 client's browser ──POST (JSON)──▶ Apps Script doPost ──▶ Google Form responses
         ▲                                                        │
-  GitHub Pages (index.html)                              optional linked Sheet
+  GitHub Pages (index.html)                              responses Sheet     
 ```
 
 No answers are ever stored in the page or the repo that hosts it.
@@ -17,7 +17,8 @@ No answers are ever stored in the page or the repo that hosts it.
 | File | What it is |
 |---|---|
 | `index.html` | The survey. Self-contained, vanilla JS, no build step. |
-| `apps-script/Code.gs` | Creates the Google Form (`setupForm`) and serves the webhook (`doPost`). Runs in your Google account. |
+| `apps-script/Code.gs` | Creates the Google Form and its responses Sheet (`setupForm`) and serves the webhook (`doPost`). Runs in your Google account. |
+| `questions.csv` | The same questions as a spreadsheet. Import into Google Sheets (File > Import) to keep a question bank or build your own form. |
 
 ## Setup (one time, about 10 minutes)
 
@@ -27,8 +28,9 @@ No answers are ever stored in the page or the repo that hosts it.
    `NOTIFY_EMAIL` with the address that should get a copy of every
    submission (or leave it to use your Google account's address). Save.
 2. **Create the Form.** In the function dropdown pick `setupForm`, click
-   **Run**, approve the permission prompt. The log shows the Form's edit
-   link. You do not need to create a Sheet or Form by hand.
+   **Run**, approve the permission prompt. It creates the Form and a
+   Google Sheet that collects every response; the log shows both links.
+   You do not need to create either by hand.
 3. **Deploy the webhook.** **Deploy > New deployment > Web app.**
    - Execute as: **Me**
    - Who has access: **Anyone** (anything stricter puts your clients behind a

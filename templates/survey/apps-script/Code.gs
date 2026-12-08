@@ -3,11 +3,12 @@
  *
  * One file, two jobs:
  *   1. setupForm()  — run ONCE by hand: creates the Google Form with all
- *                     questions and stores its ID in Script Properties.
+ *                     questions, plus a Google Sheet that collects every
+ *                     response, and stores the Form ID in Script Properties.
  *   2. doPost(e)    — the webhook: receives the JSON payload from
  *                     index.html and submits it as a real Form response,
  *                     so answers show up in the Form's "Responses" tab
- *                     (and its linked Sheet, if you connect one).
+ *                     and in the linked Sheet.
  *
  * Deploy steps live in ../README.md.
  */
@@ -124,10 +125,15 @@ function setupForm() {
   // Safety net: full payload always lands here, even if an item mapping fails.
   form.addParagraphTextItem().setTitle(RAW_ITEM_TITLE);
 
+  // Responses Sheet: one row per submission, one column per question.
+  var sheet = SpreadsheetApp.create(FORM_TITLE + ' (responses)');
+  form.setDestination(FormApp.DestinationType.SPREADSHEET, sheet.getId());
+
   PropertiesService.getScriptProperties().setProperty('FORM_ID', form.getId());
 
   Logger.log('Form created.');
   Logger.log('Edit / view responses: ' + form.getEditUrl());
+  Logger.log('Responses Sheet: ' + sheet.getUrl());
   Logger.log('Form ID stored in Script Properties.');
 }
 
