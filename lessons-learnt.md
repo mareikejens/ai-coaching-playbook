@@ -10,7 +10,7 @@ I came to see the job less as teaching tools and more as three things:
 
 1. **A safe space to experiment.** Somewhere people can try things, break things and ask the "dumb" questions they would never ask a colleague. Most blockers below are emotional, so the room matters more than the curriculum.
 2. **Accountability.** Think personal trainer, not course. People know they should practise. What they lack is someone who expects them to show up having tried. The session rhythm and the homework check-in do most of that work.
-3. **Guidance and clarity.** People are confused: new tools every week, contradictory advice, a flood of newsletters. The coach filters: what matters for this person right now, and what they can safely ignore.
+3. **Guidance and clarity.** People are confused: new tools every week, contradictory advice, a flood of newsletters. The coach filters: what matters for this person right now, and what they can safely ignore. Especially at the start, people often struggle to ask questions at all, because there are too many unknown unknowns. So part of the job is showing what's possible before they know to ask.
 
 The accountability part is also why I set a high price point. Paying a real amount is a commitment: it makes people protect the time, show up prepared and push through the first frustration.
 
@@ -21,7 +21,7 @@ The accountability part is also why I set a high price point. Paying a real amou
 | **Shame** | "Everyone can do this, I'm so clumsy." "I prompt so sloppily, it's embarrassing." People apologise before sharing their prompts. | Name it. Ask for a "shame score" from 1 to 10 at the start and aim to get it to 3 or below by the end. Normalise dumb questions: the AI doesn't judge, so ask it the questions you wouldn't ask a colleague. Shame feeds on itself, turns into frustration, then into giving up. Catch it early. |
 | **Blaming themselves for the platform** | Evenings lost thinking they broke something, when IT had changed a setting or the vendor had moved a menu. | Say early and often: menus change every few weeks, features differ by plan and by admin settings. "It might not be you" is one of the most relieving sentences in the whole programme. |
 | **Underselling their own skill** | Self-described beginners with setups that are better than most. | Open with what they already do well. "You're further along than you think" is often simply true, and it changes the session. |
-| **Feeling too late or too old** | "I'd have to learn a whole new way of doing everything." "I know how to do the other things." | Start from their existing job, not from AI. One task, one win. Use framing they already know: delegating to an intern vs. a senior hire. |
+| **Feeling too late or too old** | "I'd have to learn a whole new way of doing everything." "I know how to do the other things." | Start from their existing job, not from AI. One task, one win. Use framing they already know: managing a junior vs. briefing a senior. |
 | **Delegating the learning** | "Someone on my team will build it." | Leaders have to use it themselves, or they can't judge what their team builds or ask for the right things. Pair across levels: reverse mentoring works. |
 | **Distrust after an early burn** | "Last year it made things up instead of saying it couldn't open the file." | Explain why it happens (probabilistic output, it would rather invent than admit it doesn't know). Add "ask rather than invent" to the instructions. Retry: what failed months ago often works now. |
 | **Giving up after one try** | "I try something, it doesn't work, I give up." | Teach iteration as the method, not as failure: the first version is 80%, feedback gets it the rest of the way. "Message me before you give up." |
@@ -40,7 +40,7 @@ The accountability part is also why I set a high price point. Paying a real amou
 - **Personal, high-relevance output beats productivity.** The strongest moments weren't time savings: a strengths report built from someone's own assessment results, or a property analysis that led to a better decision. Start with something that matters to them.
 - **"Just tell it to turn this conversation into a skill."** Removes the blank-page effort of building skills.
 - **The word "inherits."** Global → project → prompt. One word gave several people the mental model they lacked.
-- **Intern vs. senior hire.** Workflow = you give the steps. Agent = you give the goal. Managers get it instantly because it maps onto delegation they already do.
+- **Junior vs. senior.** Workflow = you give the steps. Agent = you give the goal. Managers get it instantly because it maps onto delegation they already do.
 - **"If you can write it as fixed rules, automate it. If it's fuzzy, it's a skill."** Removes the false belief that skills must be perfectly repeatable.
 - **The AI helps design its own setup.** When the model asks "should this go in your global file?", people realise they can ask it how to organise their context.
 - **Knowing the limits.** Explaining that language models judge visual layout poorly and do mental arithmetic badly (ask them to use code for numbers) gave people permission to stop forcing those tasks.
@@ -54,15 +54,13 @@ The accountability part is also why I set a high price point. Paying a real amou
 
 ## 3. What didn't land
 
-- **Slide generation.** Turning content into well-formatted decks disappointed in every engagement. Use AI for the storyline and content, keep the formatting human (or use a fixed template).
-- **Calculations in prompts.** Invoices and numbers came out wrong. Anything deterministic belongs in a template, a spreadsheet formula or code.
-- **A compliant setup that is inconvenient.** Two-tool setups (one tool for regulated client data, one for everything else) tend to get abandoned. The compliant path has to be the easy path, or people drift back.
-- **Scheduled automations, early on.** They failed when the person didn't yet trust the underlying skill, or when the computer had to be on.
-- **AI-drafted outreach that sounds sterile.** Some people prefer their own template plus manual edits. That's fine.
-- **Setup friction eating the session.** Team-plan admin settings, missing paid plans, connectors needing an app restart. Check access before the session.
-- **Too much too fast.** "You take big bites." Session 1 in particular was "a bit much at once" more than once. Plan about 30% more time than you think, keep session 1 light, and offer the second session within a week. An intensive start (e.g. a half-day) also helps get past the first frustration.
-- **Dictation in German or mixed languages.** It worked far worse than in English for several people, and some simply prefer typing. Test it in their language before recommending it.
-- **Over-engineered solutions.** Code for meeting notes, or remote-controlling a computer to fill an app with no connector. If the simple route works, take it.
+- **Slide formatting.** One coachee found the slide plugin slow and the result unconvincing, and gave up on it. Use AI for the storyline and content. For the formatting, use a fixed template, or build the deck in HTML first and export it.
+- **Calculations in prompts.** Invoice generation didn't really work. Anything deterministic belongs in a template, a spreadsheet formula or code.
+- **A compliant setup that is inconvenient.** In one engagement, a two-tool setup (one tool for regulated client data, one for everything else) was dropped once the limits of the compliant tool showed. The compliant path has to be the easy path, or people drift back.
+- **Fully automated outreach.** One coachee kept writing applicant emails by hand: full automation might sound sterile, and they couldn't trust the questions it would tailor to each person. Their own template plus manual edits is a fine answer.
+- **Missing paid plans.** Features failed in the session because the coachee was still on a free plan. Check access before the session.
+- **Too much too fast.** One coachee's feedback to me: I take very big bites and assume clients can do it all too. Plan about 30% more time than you think, closer to six sessions than three, and keep session 1 light.
+- **Dictation in German.** For one coachee, built-in dictation handled German so badly that she switched to English. Test it in their language before recommending it.
 - **Busy slides.** "Less is more." Coaching material should be calmer than conference slides.
 
 ## 4. Homework
@@ -94,6 +92,11 @@ The accountability part is also why I set a high price point. Paying a real amou
 17. Review your context files once a month.
 18. Use AI to check your own biases, e.g. re-read rejected applications with a devil's-advocate persona.
 19. Run a short weekly review: what should become a skill, what should become an automation, what should I stop doing?
+20. Start one stage lower. Most failed agent attempts should have been a prompt.
+21. Stuck after three rounds? Change the input, not the wording: add information or a file.
+22. Verify every name, number and source.
+23. Reversible: delegate. Irreversible: review first.
+24. Brief it like a senior colleague: the goal, the limits, what good looks like.
 
 ## 6. For the coach
 

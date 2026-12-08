@@ -18,14 +18,14 @@ Frameworks, templates and lessons from a year of one-to-one AI coaching for seni
 frameworks/
 ├── coaching-arc.md        3 to 6 sessions, what each one builds
 ├── four-stages.md         prompt · workflow · automation · agent
-├── context-layers.md      root file, personal, project, skills, outputs
+├── context-layers.md      profile, project, skill, linked docs, connectors
 ├── models-vs-harness.md   what a model is, what the tool around it is, open vs. closed
 └── use-case-finder.md     40-minute exercise: from "my week" to an AI map
 templates/
 ├── intake-survey.md       pre-session questions (an online version lives in a separate repo)
 ├── session-01-agenda.md   foundation session, with prep checklist
 ├── session-recap.md       living recap doc per coachee
-└── master-deck.html       session 1 slides in HTML: 14 core + 12 optional, placeholders, speaker notes
+└── master-deck.html       session 1 slides in HTML: 16 core + 16 optional, placeholders, speaker notes
 prompts/
 └── starter-prompts.md     skill creation, voice skill, handover, simplest plan first
 lessons-learnt.md          emotional blockers, what clicks, what doesn't, rules that held up
