@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 1:1 Coaching · Master deck</title>
+<!--
+  Master deck for 1:1 AI coaching. Part of the AI coaching playbook, CC BY 4.0.
+
+  HOW TO USE
+  - Open in any browser. Arrow keys or click to move, N shows speaker notes, F full screen,
+    O shows the slide overview. Print (Cmd/Ctrl+P, landscape) gives one slide per page.
+  - Everything in [square brackets] is a placeholder. Fill it from the intake survey.
+  - Slides marked CORE make a 60-minute session 1. OPTIONAL slides are a library: pick at most two.
+    Delete what you don't use, so the person sees a short deck.
+  - To rebrand, change the five colours and three fonts in :root below. Nothing else needs to change.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root {
+  --paper: #FAF6F1;   /* background */
+  --ink: #0E0E0C;     /* text, lines */
+  --muted: #6E675F;   /* secondary text */
+  --line: #DDD5CA;    /* borders, rules */
+  --hot: #FF5B1F;     /* the one accent: highlights, the stage you're in */
+  --serif: 'Instrument Serif', Georgia, serif;
+  --sans: 'Inter', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #1d1b19; font-family: var(--sans); color: var(--ink); }
+#stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+#deck { width: 1280px; height: 720px; position: relative; transform-origin: center center; flex: none; }
+.slide { position: absolute; inset: 0; background: var(--paper); padding: 56px 72px 64px; display: none; flex-direction: column; }
+.slide.active { display: flex; }
+
+/* type */
+.eyebrow { font-family: var(--mono); font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: 104px; line-height: 0.95; letter-spacing: -1px; }
+h2 { font-family: var(--serif); font-weight: 400; font-size: 58px; line-height: 1.02; letter-spacing: -0.5px; margin-bottom: 30px; }
+.hot { color: var(--hot); }
+.ph { background: rgba(255, 91, 31, 0.13); border-bottom: 2px dashed var(--hot); padding: 0 4px; }
+p, li, td, th { font-size: 20px; line-height: 1.4; }
+.small { font-size: 16px; color: var(--muted); }
+.lead { font-size: 26px; line-height: 1.35; max-width: 980px; }
+b { font-weight: 700; }
+
+/* footer: coach name left, credit + page right */
+.foot { position: absolute; left: 72px; right: 72px; bottom: 22px; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 12px; letter-spacing: 1.5px; color: var(--muted); text-transform: uppercase; }
+
+/* building blocks */
+.grid { display: grid; gap: 18px; flex: 1; align-content: start; }
+.g2 { grid-template-columns: 1fr 1fr; } .g3 { grid-template-columns: repeat(3, 1fr); } .g4 { grid-template-columns: repeat(4, 1fr); }
+.card { border: 2px solid var(--ink); padding: 22px 24px; background: var(--paper); display: flex; flex-direction: column; gap: 8px; }
+.card.on { border: 3px solid var(--hot); }
+.card .tag { font-family: var(--mono); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+.card .name { font-family: var(--serif); font-size: 34px; line-height: 1.05; }
+.card ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.card li { font-size: 18px; padding-left: 18px; position: relative; }
+.card li::before { content: "·"; position: absolute; left: 4px; color: var(--hot); font-weight: 700; }
+.bar { margin-top: auto; border-top: 2px solid var(--ink); padding-top: 12px; display: flex; gap: 18px; align-items: baseline; }
+.bar .k { font-family: var(--mono); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--hot); white-space: nowrap; }
+.bar p { font-size: 19px; }
+
+table { width: 100%; border-collapse: collapse; }
+th { font-family: var(--mono); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); font-weight: 500; text-align: left; padding: 0 14px 10px 0; border-bottom: 2px solid var(--ink); }
+td { padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 18px; }
+td:first-child { font-weight: 700; white-space: nowrap; }
+
+/* numbered list of examples (stage slides) */
+.ex { display: flex; flex-direction: column; flex: 1; }
+.ex-row { display: grid; grid-template-columns: 54px 1fr; border-bottom: 1px solid var(--line); padding: 10px 0; }
+.ex-row .n { font-family: var(--mono); font-size: 15px; color: var(--hot); padding-top: 3px; }
+.ex-row .t { font-size: 20px; font-weight: 600; }
+.ex-row .d { font-size: 16px; color: var(--muted); }
+
+/* the four stages: nested boxes */
+.split { display: grid; grid-template-columns: 470px 1fr; gap: 48px; flex: 1; align-items: start; }
+.rings .ring { border: 2px solid var(--ink); padding: 12px 30px 30px; background: var(--paper); }
+.rings .ring > .rl { font-family: var(--mono); font-size: 13px; letter-spacing: 3px; margin-bottom: 10px; }
+.rings .ring.on { background: var(--hot); border-color: var(--hot); }
+.rings .ring.on > .rl { color: var(--paper); }
+.rings .core { height: 96px; background: var(--ink); color: var(--paper); display: flex; align-items: center; justify-content: center; font-family: var(--mono); letter-spacing: 4px; font-size: 16px; }
+.rings .core.on { background: var(--hot); }
+.mini { position: absolute; right: 72px; top: 56px; width: 150px; }
+.mini .ring { padding: 4px 9px 9px; border-width: 1.5px; }
+.mini .ring > .rl { font-size: 8px; letter-spacing: 1.5px; margin-bottom: 4px; }
+.mini .core { height: 26px; font-size: 8px; letter-spacing: 1.5px; }
+.stages { display: flex; flex-direction: column; gap: 14px; }
+.stg { display: grid; grid-template-columns: 150px 1fr; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.stg .tag { font-family: var(--mono); font-size: 13px; letter-spacing: 2px; color: var(--muted); padding-top: 8px; }
+.stg .name { font-family: var(--serif); font-size: 34px; line-height: 1.1; }
+.stg .d { font-size: 18px; }
+.ctx { font-family: var(--mono); font-size: 14px; letter-spacing: 2px; text-transform: uppercase; margin-top: 10px; }
+
+/* flow: a → b → c */
+.flow { display: grid; grid-template-columns: 1fr 44px 1fr 44px 1fr; align-items: stretch; height: 230px; margin-bottom: 20px; }
+.flow .arr { display: flex; align-items: center; justify-content: center; font-size: 32px; color: var(--hot); }
+
+/* quote slide */
+.quote { font-family: var(--serif); font-size: 60px; line-height: 1.1; max-width: 1060px; margin: 10px 0 28px; }
+
+/* cover */
+.cover { justify-content: space-between; }
+.cover h1 { margin-top: 70px; }
+.cover .meta { font-family: var(--mono); font-size: 15px; letter-spacing: 2px; text-transform: uppercase; }
+
+/* notes + coach chips (hidden until N) */
+.notes { display: none; }
+.chip { display: none; position: absolute; top: 18px; left: 22px; font-family: var(--mono); font-size: 11px; letter-spacing: 2px; padding: 4px 8px; border: 1.5px solid var(--ink); }
+.chip.opt { border-style: dashed; color: var(--muted); }
+body.coach .chip { display: block; }
+#notes { display: none; position: fixed; left: 0; right: 0; bottom: 0; max-height: 34vh; overflow: auto; background: #14120f; color: #EDE7DF; font-size: 17px; line-height: 1.5; padding: 16px 28px 22px; border-top: 3px solid var(--hot); z-index: 5; }
+#notes b { color: var(--hot); }
+body.coach #notes { display: block; }
+#help { position: fixed; right: 14px; top: 10px; transition: opacity 1s; font-family: var(--mono); font-size: 11px; color: #8a847c; letter-spacing: 1px; z-index: 4; }
+body.coach #help { display: none; }
+
+/* overview: all slides as thumbnails */
+body.overview #stage { position: static; display: block; padding: 24px; overflow: auto; height: 100%; }
+body.overview #deck { width: auto; height: auto; transform: none !important; display: grid; grid-template-columns: repeat(auto-fill, 320px); gap: 18px; justify-content: center; }
+body.overview .slide { display: flex; position: relative; width: 1280px; height: 720px; zoom: 0.25; cursor: pointer; outline: 6px solid transparent; }
+body.overview .slide.active { outline-color: var(--hot); }
+body.overview .slide .chip { display: block; font-size: 28px; }
+
+@media print {
+  @page { size: 1280px 720px; margin: 0; }
+  html, body { background: var(--paper); }
+  #stage { position: static; display: block; }
+  #deck { transform: none !important; width: 1280px; height: auto; }
+  .slide { display: flex !important; position: relative; width: 1280px; height: 720px; page-break-after: always; break-after: page; }
+  #notes, #help, .chip { display: none !important; }
+}
+</style>
+</head>
+<body>
+<div id="stage"><div id="deck">
+
+<!-- 01 COVER -->
+<section class="slide cover" data-core>
+  <div class="eyebrow">AI 1:1 Coaching · Session 01 · <span class="ph">[Date]</span></div>
+  <h1>Know what to hand<br><span class="hot">to AI.</span></h1>
+  <div class="meta"><span class="ph">[Name]</span> × <span class="ph">[Coach]</span> · <span class="ph">[Time, place or video link]</span></div>
+  <aside class="notes">Open warm and short. <b>Make the title their own goal</b> from the survey, in their words where you can ("An AI that sounds like me", "Know what to hand to the team"). In your own notes: their role, how long in it, which tools and plan they have, what they said they want to skip. Note the hard stop.</aside>
+</section>
+
+<!-- 02 GOALS -->
+<section class="slide" data-core>
+  <div class="eyebrow">My goals for this session</div>
+  <h2>Two goals <span class="hot">for this hour.</span></h2>
+  <div class="grid g2">
+    <div class="card"><div class="tag">Goal 1 · Creativity</div><div class="name">See what's possible</div><p>More ideas for where AI fits your week.</p></div>
+    <div class="card on"><div class="tag">Goal 2 · One win</div><div class="name">One thing that works</div><p><span class="ph">[Their first use case]</span>, built today, yours to keep.</p></div>
+  </div>
+  <aside class="notes">Your two goals, said out loud before their asks. Swap goal 1 for <b>Confidence: "You're further along than you think"</b> when the survey shows a strong setup and a self-critical person. Come back to this slide at the close and ask whether both goals were met.</aside>
+</section>
+
+<!-- 03 WHAT I HEARD -->
+<section class="slide" data-core>
+  <div class="eyebrow">From your survey</div>
+  <h2><span class="ph">[Good at the chat.]</span> <span class="hot"><span class="ph">[Ready for the next layer.]</span></span></h2>
+  <div class="grid g2">
+    <div class="card"><div class="tag">Already working</div><ul><li><span class="ph">[What they do well, in their words]</span></li><li><span class="ph">[Tools and features they already use]</span></li><li><span class="ph">[Their stack: mail, docs, chat, tasks]</span></li></ul></div>
+    <div class="card on"><div class="tag">Where it stalls</div><ul><li><span class="ph">[What didn't work]</span></li><li><span class="ph">[What feels like a black box]</span></li><li><span class="ph">[The recurring task that is still manual]</span></li></ul></div>
+  </div>
+  <aside class="notes">Read it back <b>in their words</b>, then ask: "Did I get it right? Anything missing?" Being heard is half the session. Always open with what works: most people undersell themselves. Ask live whatever the survey didn't cover (plan, sensitive data, recurring tasks). Check their employer's AI policy before you suggest a tool.</aside>
+</section>
+
+<!-- 04 THEIR ONE THING -->
+<section class="slide">
+  <div class="eyebrow">Your one thing from this series</div>
+  <p class="quote">“<span class="ph">[Their goal, word for word from the survey]</span>”</p>
+  <p class="lead">Today we make it concrete with one real task: <span class="ph">[the task]</span>.</p>
+  <aside class="notes">Use it for a series, not a one-off. Their exact words, then name the thread (a leadership goal, a voice goal, a tool goal). Ask: <b>what does "done" look like in four to six weeks?</b> For example: "I send an AI draft without rewriting it."</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 05 AGENDA -->
+<section class="slide" data-core>
+  <div class="eyebrow">Today · 60 minutes</div>
+  <h2>Most of the hour <span class="hot">is building.</span></h2>
+  <table>
+    <tr><th>Min</th><th>Block</th><th>What we do</th><th>You leave with</th></tr>
+    <tr><td>00–10</td><td>Align</td><td>Goals, how we work together</td><td>A shared "done"</td></tr>
+    <tr><td>10–20</td><td>Model</td><td>How AI works, the four stages</td><td>One vocabulary</td></tr>
+    <tr><td>20–50</td><td>Build</td><td><span class="ph">[Their first use case]</span></td><td>A first working version</td></tr>
+    <tr><td>50–60</td><td>Close</td><td>Test it, homework, next date</td><td>Next steps</td></tr>
+  </table>
+  <aside class="notes"><b>Protect the build block.</b> If alignment runs long, cut the theory, not the build. Session 1 is the one people call "a bit much at once": keep it light and offer session 2 within a week. Alternative layout: list their asks from the survey (01, 02, 03) with your answer to each as an arrow line.</aside>
+</section>
+
+<!-- 06 BLACK BOX -->
+<section class="slide" data-core>
+  <div class="eyebrow">Opening the black box</div>
+  <h2>Three facts that explain <span class="hot">most surprises.</span></h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">01</div><div class="name">It predicts. It doesn't look things up.</div><p class="small">So: sounding sure isn't being right. Check names, numbers and sources.</p></div>
+    <div class="card"><div class="tag">02</div><div class="name">It only knows what's in front of it.</div><p class="small">So: your files, instructions and connected apps matter more than clever wording.</p></div>
+    <div class="card"><div class="tag">03</div><div class="name">It starts fresh every chat.</div><p class="small">So: put recurring context where it lasts: instructions, projects, skills.</p></div>
+  </div>
+  <aside class="notes">Five minutes, no more. Fact 1 is why AI should never be the calculator of record: it writes the formula, the spreadsheet does the maths. Fact 3 has a nuance: memory features exist, but don't rely on them for work context. If they asked to skip theory, this is the only theory slide.</aside>
+</section>
+
+<!-- 07 METAPHORS -->
+<section class="slide">
+  <div class="eyebrow">Mental model</div>
+  <h2>The technical terms, <span class="hot">in plain words.</span></h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">Model</div><div class="name">The brain</div><p class="small">Predicts the next word. No memory, no internet, no actions of its own.</p></div>
+    <div class="card"><div class="tag">Context</div><div class="name">The memory</div><p class="small">Instructions, chat history, attached files, search results.</p></div>
+    <div class="card"><div class="tag">Tools</div><div class="name">The hands</div><p class="small">Search, read files, query a database, send a message.</p></div>
+    <div class="card"><div class="tag">Connector</div><div class="name">The plug</div><p class="small">One standard way to link the AI to another system.</p></div>
+    <div class="card"><div class="tag">Harness</div><div class="name">The conductor</div><p class="small">Everything around the model: tools, permissions, memory.</p></div>
+    <div class="card on"><div class="tag">Agent</div><div class="name">The whole package</div><p class="small">Gets a goal and rules, picks its own steps until done.</p></div>
+  </div>
+  <aside class="notes">For people who want "a little theory along the way". Point at the harness: <b>the model is a commodity, the harness and their context make the difference.</b> Skip with advanced users.</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 08 FRAMEWORK -->
+<section class="slide" data-core>
+  <div class="eyebrow">The framework</div>
+  <h2>Four ways to <span class="hot">work with AI.</span></h2>
+  <div class="split">
+    <div class="rings">
+      <div class="ring"><p class="rl">04 · AGENT</p>
+        <div class="ring"><p class="rl">03 · AUTOMATION</p>
+          <div class="ring"><p class="rl">02 · WORKFLOW</p>
+            <div class="core">01 · PROMPT</div>
+      </div></div></div>
+      <p class="ctx">→ The further out, the more context it needs</p>
+    </div>
+    <div class="stages">
+      <div class="stg"><div class="tag">01 · CORE</div><div><p class="name">Prompt</p><p class="d">A single instruction. You're right there in the chat.</p></div></div>
+      <div class="stg"><div class="tag">02 · CHAIN</div><div><p class="name">Workflow</p><p class="d">Steps in a fixed order, reusable. Often called a <b>"skill"</b>.</p></div></div>
+      <div class="stg"><div class="tag">03 · TRIGGER</div><div><p class="name">Automation</p><p class="d">A time or an event starts the workflow. Runs without you.</p></div></div>
+      <div class="stg"><div class="tag">04 · GOAL</div><div><p class="name">Agent</p><p class="d">You set the goal and the limits. The path is open.</p></div></div>
+    </div>
+  </div>
+  <aside class="notes">The core slide: use the <b>same slide for everyone in a team</b>, so they share one vocabulary. Say it out loud: <b>all four are equally valid, it's not a ladder.</b> Most value still sits in stages 1 and 2, and people who only prompt often feel behind when they aren't. Ask for one real example of theirs per stage. Then say where they are today and which stage you build in.</aside>
+</section>
+
+<!-- 09 CONTEXT PER STAGE -->
+<section class="slide">
+  <div class="eyebrow">The framework · Context</div>
+  <h2>The further out you go, <span class="hot">the more context matters.</span></h2>
+  <table>
+    <tr><th>Stage</th><th>Context it needs</th><th>Systems it touches</th></tr>
+    <tr><td>Prompt</td><td>What you type in the moment</td><td>The chat (plus files, projects)</td></tr>
+    <tr><td>Workflow</td><td>+ your style, your other skills</td><td>+ docs and drives</td></tr>
+    <tr><td>Automation</td><td>+ trigger, status, a place to keep state</td><td>+ mail, calendar, CRM, task tool</td></tr>
+    <tr><td>Agent</td><td>+ goal, limits, tools</td><td>Everything above, and it takes actions</td></tr>
+  </table>
+  <aside class="notes">Use when someone jumps straight to agents. The gap between "I want an agent" and "I have written down my context" is usually the real work.</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 10 STAGE 01 -->
+<section class="slide" data-core>
+  <div class="mini rings"><div class="ring"><p class="rl">AGENT</p><div class="ring"><p class="rl">AUTOMATION</p><div class="ring"><p class="rl">WORKFLOW</p><div class="core on">PROMPT</div></div></div></div></div>
+  <div class="eyebrow">Stage 01 · Prompt</div>
+  <h2>You ask, <span class="hot">it answers.</span></h2>
+  <div class="ex">
+    <div class="ex-row"><div class="n">01</div><div><p class="t">Reply to a tricky email</p><p class="d">Firm, short, keeps the relationship</p></div></div>
+    <div class="ex-row"><div class="n">02</div><div><p class="t">An update from your bullet notes</p><p class="d">One page, plain language</p></div></div>
+    <div class="ex-row"><div class="n">03</div><div><p class="t">A contract, explained</p><p class="d">Key commitments, risks, questions for legal</p></div></div>
+    <div class="ex-row"><div class="n">04</div><div><p class="t">A job ad from a role brief</p><p class="d">Clear, inclusive, in your house style</p></div></div>
+    <div class="ex-row"><div class="n">05</div><div><p class="t"><span class="ph">[One from their survey]</span></p><p class="d"><span class="ph">[Why it fits]</span></p></div></div>
+  </div>
+  <aside class="notes">Five examples <b>for their role</b>, not generic ones: rewrite all five from the survey (a COO gets a board memo, a marketer a campaign update). At least one should be something they already do, so they see themselves on the slide.</aside>
+</section>
+
+<!-- 11 STAGE 02 -->
+<section class="slide" data-core>
+  <div class="mini rings"><div class="ring"><p class="rl">AGENT</p><div class="ring"><p class="rl">AUTOMATION</p><div class="ring on"><p class="rl">WORKFLOW</p><div class="core">PROMPT</div></div></div></div></div>
+  <div class="eyebrow">Stage 02 · Workflow / skill</div>
+  <h2>Several steps, <span class="hot">always the same.</span></h2>
+  <div class="ex">
+    <div class="ex-row"><div class="n">01</div><div><p class="t">Call notes → decision memo → task list</p><p class="d">Same template every time, owners named</p></div></div>
+    <div class="ex-row"><div class="n">02</div><div><p class="t">Proposal → plain-language summary → three questions</p><p class="d">Before every important call</p></div></div>
+    <div class="ex-row"><div class="n">03</div><div><p class="t">Your notes → voice skill → ready to send</p><p class="d">Emails and updates that sound like you</p></div></div>
+    <div class="ex-row"><div class="n">04</div><div><p class="t">Three offers → comparison → recommendation</p><p class="d">A selection memo in your format</p></div></div>
+    <div class="ex-row"><div class="n">05</div><div><p class="t"><span class="ph">[Their recurring task]</span></p><p class="d"><span class="ph">[Input → steps → output]</span></p></div></div>
+  </div>
+  <div class="bar"><span class="k">Set it up once</span><p>Do it once in chat, then say <b>"turn this into a skill"</b>. Fix it every time you use it.</p></div>
+  <aside class="notes">Usually the stage you build in on day 1. "Turn this conversation into a skill" removes the blank-page effort. Rule of thumb: <b>prompted the same thing three times? Make it a skill.</b></aside>
+</section>
+
+<!-- 12 STAGE 03 -->
+<section class="slide" data-core>
+  <div class="mini rings"><div class="ring"><p class="rl">AGENT</p><div class="ring on"><p class="rl">AUTOMATION</p><div class="ring"><p class="rl">WORKFLOW</p><div class="core">PROMPT</div></div></div></div></div>
+  <div class="eyebrow">Stage 03 · Automation</div>
+  <h2>A trigger starts it. <span class="hot">No one has to ask.</span></h2>
+  <div class="ex">
+    <div class="ex-row"><div class="n">01</div><div><p class="t">Monday 07:00 → your weekly plan, ready before you sit down</p><p class="d">Tasks + calendar → AI → planning doc</p></div></div>
+    <div class="ex-row"><div class="n">02</div><div><p class="t">Friday 16:00 → status digest for leadership</p><p class="d">Task tool → AI → team chat</p></div></div>
+    <div class="ex-row"><div class="n">03</div><div><p class="t">Meeting ends → decisions and draft tasks</p><p class="d">Transcript → AI → a list for you to confirm</p></div></div>
+    <div class="ex-row"><div class="n">04</div><div><p class="t">Report arrives → checked against milestones</p><p class="d">Mail → AI → tracking sheet</p></div></div>
+    <div class="ex-row"><div class="n">05</div><div><p class="t"><span class="ph">[Trigger → their task]</span></p><p class="d"><span class="ph">[Source → AI → destination]</span></p></div></div>
+  </div>
+  <div class="bar"><span class="k">Set it up once</span><p>Start with a workflow that already runs well by hand. Then put it on a schedule.</p></div>
+  <aside class="notes">Most assistants now schedule and trigger work natively. Separate automation tools are for flows that must be deterministic, span many systems or need an audit trail. Early automations fail when the person doesn't trust the underlying skill yet, so <b>trust first, schedule second</b>.</aside>
+</section>
+
+<!-- 13 STAGE 04 -->
+<section class="slide" data-core>
+  <div class="mini rings"><div class="ring on"><p class="rl">AGENT</p><div class="ring"><p class="rl">AUTOMATION</p><div class="ring"><p class="rl">WORKFLOW</p><div class="core">PROMPT</div></div></div></div></div>
+  <div class="eyebrow">Stage 04 · Agent</div>
+  <h2>You set the goal. <span class="hot">It finds the path.</span></h2>
+  <div class="ex">
+    <div class="ex-row"><div class="n">01</div><div><p class="t">"Keep my week running while I'm travelling."</p><p class="d">Triages the inbox → moves meetings → drafts replies, asks before sending</p></div></div>
+    <div class="ex-row"><div class="n">02</div><div><p class="t">"Get the team to the offsite, within budget."</p><p class="d">Compares options → holds dates → books once you approve</p></div></div>
+    <div class="ex-row"><div class="n">03</div><div><p class="t">"Which of my tasks should I really drop?"</p><p class="d">Rereads your backlog → challenges what you keep → argues for cuts</p></div></div>
+    <div class="ex-row"><div class="n">04</div><div><p class="t">"Onboard the new hire by Monday."</p><p class="d">Checks the list → books intros → raises access requests</p></div></div>
+  </div>
+  <div class="bar"><span class="k">People decide</span><p>It proposes, a person approves. Nothing is sent, booked or paid without you.</p></div>
+  <aside class="notes">Write each example as <b>a brief you'd give a person</b>, with the agent's likely steps underneath. Start agents on low-stakes personal tasks: a wrong step at work costs reputation. Coding agents are a special case: they build an app that then runs without AI.</aside>
+</section>
+
+<!-- 14 JUNIOR VS SENIOR -->
+<section class="slide">
+  <div class="eyebrow">Agents · Mental model</div>
+  <h2>Steps for a junior. <span class="hot">A goal for a senior.</span></h2>
+  <div class="grid g2">
+    <div class="card"><div class="tag">Stages 1 to 3 · Like managing a junior</div><ul><li>Open the file.</li><li>Pull the numbers.</li><li>Make the chart.</li></ul></div>
+    <div class="card on"><div class="tag">Stage 4 · Like briefing a senior</div><ul><li><b>Goal:</b> board pack by Thursday.</li><li><b>Limit:</b> two hours, nothing sent out.</li><li><b>Check:</b> show me before it goes.</li></ul></div>
+  </div>
+  <div class="bar"><span class="k">Guardrails</span><p>Drafts yes, sending no. Decide what it may read, what it may change, what needs your approval.</p></div>
+  <aside class="notes">Lands instantly with managers, because it maps onto delegation they already do. The skill that agents need is <b>delegation</b>: a clear brief, checkpoints, reviewing the output.</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 15 WHERE CONTEXT LIVES -->
+<section class="slide" data-core>
+  <div class="eyebrow">The setup · Where context lives</div>
+  <h2>Context, from always <span class="hot">to right now.</span></h2>
+  <table>
+    <tr><th>Layer</th><th>What lives here</th><th>Example</th><th>Changes</th></tr>
+    <tr><td>Profile</td><td>Who you are, how it should work with you</td><td>"Be direct, say when you don't know."</td><td>Rarely</td></tr>
+    <tr><td>Project</td><td>Standing rules for one area of work</td><td>"Weekly planning: never write to the task tool."</td><td>When the area changes</td></tr>
+    <tr><td>Prompt &amp; skill</td><td>The task at hand. Repeat it, it becomes a skill.</td><td>"Plan my week" → weekly-plan skill</td><td>Every chat</td></tr>
+    <tr><td>Linked docs</td><td>Reference that others edit too</td><td>Team structure, AI policy</td><td>Linked, not pasted</td></tr>
+    <tr><td>Connectors</td><td>Live data</td><td>This week's calendar, open tasks</td><td>Pulled fresh</td></tr>
+  </table>
+  <div class="bar"><span class="k">Rule of thumb</span><p>Put each piece at the highest layer where it's always true. Link living docs, don't copy them in.</p></div>
+  <aside class="notes">The word that clicks is <b>"inherits"</b>: profile → project → prompt. Fill the example column from their own setup where you can. Plain markdown files they own travel between tools; a fix in the chat doesn't stick, a fix in the file does.</aside>
+</section>
+
+<!-- 16 WHEN TO DELEGATE -->
+<section class="slide">
+  <div class="eyebrow">What's possible</div>
+  <h2>When to hand a task <span class="hot">to AI.</span></h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">Test 1</div><div class="name">It recurs.</div><p class="small">Weekly, monthly, every new client. One-offs rarely pay back the setup.</p></div>
+    <div class="card"><div class="tag">Test 2</div><div class="name">It's text, data or documents.</div><p class="small">Drafting, summarising, structuring, comparing.</p></div>
+    <div class="card on"><div class="tag">Test 3</div><div class="name">A person can check it in minutes.</div><p class="small">If checking takes as long as doing, keep it human.</p></div>
+  </div>
+  <div class="bar"><span class="k">Three yeses</span><p>Hand it over. Fixed rules → automate it. Fuzzy judgement → make it a skill.</p></div>
+  <aside class="notes">For leaders whose goal is "know when to direct the team to AI". Run the test live on two or three of their team's tasks. Homework: list five team tasks and run the test on each.</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 17 APPS OR SOFTWARE -->
+<section class="slide">
+  <div class="eyebrow">Workspace or coding agent?</div>
+  <h2>Ask what <span class="hot">the deliverable is.</span></h2>
+  <div class="grid g2">
+    <div class="card"><div class="tag">Work done in your apps</div><div class="name">Agentic workspace</div><p>A weekly plan, a prepped briefing, a filled doc. Lives in your files and connectors, can run on a schedule.</p></div>
+    <div class="card on"><div class="tag">Software that keeps running</div><div class="name">Coding agent</div><p>A site, a database, an internal tool. Runs without AI, in version control.</p></div>
+  </div>
+  <div class="bar"><span class="k">Both</span><p>Skills work in both. Write them once, use them everywhere.</p></div>
+  <aside class="notes">For advanced users unsure which tool to reach for. Hesitation about coding tools is healthy for non-coders: deleted files and insecure code are real risks. Test the rule on two of their own examples.</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 18 SPEC -->
+<section class="slide" data-core>
+  <div class="eyebrow">Before we build</div>
+  <h2>Answers only <span class="hot">you have.</span></h2>
+  <div class="ex">
+    <div class="ex-row"><div class="n">01</div><div><p class="t">Who reads it, and which decision does it drive?</p></div></div>
+    <div class="ex-row"><div class="n">02</div><div><p class="t">What does one good result look like? Show an example.</p></div></div>
+    <div class="ex-row"><div class="n">03</div><div><p class="t">Where does the input come from, and in what format?</p></div></div>
+    <div class="ex-row"><div class="n">04</div><div><p class="t">When two sources disagree, which one wins?</p></div></div>
+    <div class="ex-row"><div class="n">05</div><div><p class="t">What's the smallest version you'd use next week?</p></div></div>
+  </div>
+  <aside class="notes">Five minutes, before anyone opens the AI. Teaching point: <b>these "only you know" answers are what any delegation needs</b>, to AI or to the team. Question 4 is what breaks most data builds. Replace with task-specific questions where needed (currency, materiality, audience).</aside>
+</section>
+
+<!-- 19 BUILD -->
+<section class="slide" data-core>
+  <div class="eyebrow">Today's build · 30 min</div>
+  <h2><span class="ph">[Their use case]</span>, <span class="hot">as a skill.</span></h2>
+  <div class="flow">
+    <div class="card"><div class="tag">Input</div><div class="name"><span class="ph">[Source]</span></div><p class="small"><span class="ph">[Where it lives, what's in it]</span></p></div>
+    <div class="arr">→</div>
+    <div class="card on"><div class="tag">Skill</div><div class="name"><span class="ph">[skill-name]</span></div><p class="small">The steps, the rules, one good example. Same every run.</p></div>
+    <div class="arr">→</div>
+    <div class="card"><div class="tag">Output</div><div class="name"><span class="ph">[Destination]</span></div><p class="small"><span class="ph">[Format, ready for whom]</span></p></div>
+  </div>
+  <div class="bar"><span class="k">The loop</span><p>Run it on three real cases. Fix by hand. Feed every fix back into the skill, <b>fix the rules, not the drafts.</b></p></div>
+  <aside class="notes">The main block. Steps: do it once in chat (or paste their best prompt from the survey) → "create a skill for this", let the AI interview them on the gaps → run on three entries → fix → feed the fix back. Build on dummy or anonymised data if the real data is confidential under their policy. Anything with numbers: the AI writes formulas, the sheet does the maths. Spot-check before anything is shared.</aside>
+</section>
+
+<!-- 20 RULES -->
+<section class="slide">
+  <div class="eyebrow">Heuristics</div>
+  <h2>Six <span class="hot">rules of thumb.</span></h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">1</div><div class="name">Start one stage lower.</div></div>
+    <div class="card"><div class="tag">2</div><div class="name">Third time, make it a skill.</div></div>
+    <div class="card"><div class="tag">3</div><div class="name">Stuck after three rounds? Change the input, not the wording.</div></div>
+    <div class="card"><div class="tag">4</div><div class="name">Verify every name and number.</div></div>
+    <div class="card"><div class="tag">5</div><div class="name">Reversible: delegate. Irreversible: review first.</div></div>
+    <div class="card on"><div class="tag">6</div><div class="name">Brief it like a senior colleague.</div></div>
+  </div>
+  <aside class="notes">1: most failed agent attempts should have been a prompt. 3: add information or a file instead of rephrasing. 5: the less reversible, the more review. Present them as <b>your rules from practice, not a standard.</b></aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 21 SAFETY -->
+<section class="slide">
+  <div class="eyebrow">Safety</div>
+  <h2>Risks <span class="hot">and safeguards.</span></h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">What goes wrong</div><ul><li>Sounds right, used unchecked</li><li>Invented facts and sources</li><li>Wrong data in the wrong tool</li><li>Hidden instructions in documents</li><li>A skill you stop practising</li></ul></div>
+    <div class="card"><div class="tag">Three data classes</div><ul><li><b>Public:</b> any tool</li><li><b>Internal:</b> approved account, training off</li><li><b>Sensitive:</b> only under a contract (team, enterprise, API)</li></ul></div>
+    <div class="card on"><div class="tag">Before you use an output</div><ul><li>Are the facts verified?</li><li>Would I sign it?</li><li>Who bears the consequences?</li></ul></div>
+  </div>
+  <div class="bar"><span class="k">First step</span><p>Switch off model training. Pay with money, not with your data.</p></div>
+  <aside class="notes">Take privacy fear seriously and make it concrete: which data, which tool, what the contract says. <b>Give everyone the same principle</b>: least access, human approval, the contract decides. A clear rule beats vague fear in both directions.</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 22 MULTIPLIER -->
+<section class="slide">
+  <div class="eyebrow">Helping your team</div>
+  <h2>One next step <span class="hot">per stage.</span></h2>
+  <table>
+    <tr><th>Where they are</th><th>What you notice</th><th>The one next step</th></tr>
+    <tr><td>Prompter</td><td>Re-explains context in every chat</td><td>One project with instructions and files</td></tr>
+    <tr><td>Context user</td><td>Copy-pastes between tools</td><td>Turn on mail, docs and chat connectors</td></tr>
+    <tr><td>Connected</td><td>Asks the same thing every week</td><td>Package it as a skill</td></tr>
+    <tr><td>Builder</td><td>Skills exist, but a person starts every run</td><td>Put it on a schedule, or build it as software</td></tr>
+  </table>
+  <div class="bar"><span class="k">My view</span><p>The biggest jump for most people is the first row: stop prompting, start giving lasting context.</p></div>
+  <aside class="notes">For the internal AI champion. In a 15-minute request: diagnose the stage from one question ("show me your last chat"), then give only that row's next step. <b>Don't jump people two stages.</b></aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 23 FRIDAY RETRO -->
+<section class="slide">
+  <div class="eyebrow">After today · A self-improving setup</div>
+  <h2>Every Friday, <span class="hot">your setup gets better.</span></h2>
+  <div class="flow">
+    <div class="card"><div class="tag">Reviews</div><div class="name">Your week</div><p class="small">Tasks and calendar: what you did by hand twice, what you set up and never used.</p></div>
+    <div class="arr">→</div>
+    <div class="card"><div class="tag">Asks you</div><div class="name">Three questions</div><p class="small">How automated was the week? How good was the output? How long did setup take?</p></div>
+    <div class="arr">→</div>
+    <div class="card on"><div class="tag">Suggests</div><div class="name">Build · cut · fix</div><p class="small">One skill to build, one thing to drop, one fix. Each with a ten-minute first step.</p></div>
+  </div>
+  <div class="bar"><span class="k">Ten minutes</span><p>A scheduled retro skill, Fridays. Watch the trend, not the week.</p></div>
+  <aside class="notes">For one-off sessions and busy people: it turns "no time to automate" into one automation that keeps them going after you leave. It's the accountability part of coaching, automated.</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 24 14-DAY PLAN -->
+<section class="slide">
+  <div class="eyebrow">Hands-on plan</div>
+  <h2>14 days, <span class="hot">all four stages.</span></h2>
+  <div class="ex">
+    <div class="ex-row"><div class="n">1–2</div><div><p class="t">Context: write your files</p><p class="d">Let the AI interview you, save the result. Test it: ask "who am I?"</p></div></div>
+    <div class="ex-row"><div class="n">3–5</div><div><p class="t">Prompt: use it daily on real work</p><p class="d"><span class="ph">[Their live need]</span></p></div></div>
+    <div class="ex-row"><div class="n">6–9</div><div><p class="t">Workflow: build one skill</p><p class="d">Input in → steps → draft out. Reuse it every time.</p></div></div>
+    <div class="ex-row"><div class="n">10–12</div><div><p class="t">Automation: set one trigger</p><p class="d">A daily digest on <span class="ph">[their topic]</span>, in the inbox before they start.</p></div></div>
+    <div class="ex-row"><div class="n">13–14</div><div><p class="t">Agent: give one goal, not steps</p><p class="d">Watch how it plans and when it asks.</p></div></div>
+  </div>
+  <aside class="notes">For one-off sessions with no follow-up. Tie every step to a <b>live, personal need</b>: that's the homework that gets done. Generic exploration stalls.</aside>
+  <div class="chip opt">OPTIONAL</div>
+</section>
+
+<!-- 25 HOMEWORK -->
+<section class="slide" data-core>
+  <div class="eyebrow">Before we meet again</div>
+  <h2>Use it, <span class="hot">log the misses.</span></h2>
+  <div class="ex">
+    <div class="ex-row"><div class="n">01</div><div><p class="t">Run <span class="ph">[the skill]</span> on every real case for a week. Note three misses.</p></div></div>
+    <div class="ex-row"><div class="n">02</div><div><p class="t"><span class="ph">[One small setup step]</span></p></div></div>
+    <div class="ex-row"><div class="n">03</div><div><p class="t"><span class="ph">[Pick the next use case]</span></p></div></div>
+  </div>
+  <div class="bar"><span class="k">Session 2</span><p><span class="ph">[Date, within a week]</span> · <span class="ph">[Topic]</span></p></div>
+  <aside class="notes">Homework under 30 minutes, tied to a live need, no paid upgrade or new tool required. Agree the next date live. Ask them to send the misses before the session so you fix the rules together. "Message me before you give up."</aside>
+</section>
+
+<!-- 26 CLOSE -->
+<section class="slide cover" data-core>
+  <div class="eyebrow">Take-away</div>
+  <h1>You don't need to be an engineer.<br><span class="hot">You need to have done it.</span></h1>
+  <div class="meta"><span class="ph">[Coach]</span> · <span class="ph">[Contact]</span></div>
+  <aside class="notes">Go back to the goals slide: were both met? Ask for one piece of feedback on the session itself. End on what they built, not on what's still missing.</aside>
+</section>
+
+</div></div>
+<div id="notes"></div>
+<div id="help">← → move · N notes · O overview · F full screen</div>
+
+<script>
+(function () {
+  const COACH = '[Coach]';                       // shown bottom left on every slide
+  const CREDIT = 'Based on the AI coaching playbook · CC BY 4.0';
+  const deck = document.getElementById('deck');
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const notes = document.getElementById('notes');
+  let i = 0;
+
+  slides.forEach((s, n) => {
+    const f = document.createElement('div');
+    f.className = 'foot';
+    f.innerHTML = '<span>' + COACH + '</span><span>' + CREDIT + ' · ' + String(n + 1).padStart(2, '0') + ' / ' + slides.length + '</span>';
+    s.appendChild(f);
+    if (s.hasAttribute('data-core')) {
+      const c = document.createElement('div'); c.className = 'chip'; c.textContent = 'CORE'; s.appendChild(c);
+    }
+    s.addEventListener('click', () => { if (document.body.classList.contains('overview')) { toggleOverview(); go(n); } });
+  });
+
+  function fit() {
+    if (document.body.classList.contains('overview')) return;
+    const h = window.innerHeight - (document.body.classList.contains('coach') ? notes.offsetHeight : 0);
+    const k = Math.min(window.innerWidth / 1280, h / 720);
+    deck.style.transform = 'scale(' + k + ')';
+    document.getElementById('stage').style.bottom = (document.body.classList.contains('coach') ? notes.offsetHeight : 0) + 'px';
+  }
+  function go(n) {
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, k) => s.classList.toggle('active', k === i));
+    const a = slides[i].querySelector('.notes');
+    notes.innerHTML = '<b>' + String(i + 1).padStart(2, '0') + (slides[i].hasAttribute('data-core') ? ' · CORE' : ' · OPTIONAL') + '</b> &nbsp; ' + (a ? a.innerHTML : '');
+    history.replaceState(null, '', '#' + (i + 1));
+    fit();
+  }
+  function toggleOverview() { document.body.classList.toggle('overview'); deck.style.transform = ''; fit(); }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') go(i + 1);
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(i - 1);
+    else if (e.key === 'Home') go(0);
+    else if (e.key === 'End') go(slides.length - 1);
+    else if (e.key === 'n' || e.key === 'N') { document.body.classList.toggle('coach'); fit(); }
+    else if (e.key === 'o' || e.key === 'O') toggleOverview();
+    else if (e.key === 'f' || e.key === 'F') { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); }
+  });
+  document.getElementById('stage').addEventListener('click', e => {
+    if (document.body.classList.contains('overview')) return;
+    go(e.clientX > window.innerWidth / 2 ? i + 1 : i - 1);
+  });
+  window.addEventListener('resize', fit);
+  setTimeout(() => { document.getElementById('help').style.opacity = 0; }, 6000);
+  go((parseInt(location.hash.slice(1), 10) || 1) - 1);
+})();
+</script>
+</body>
+</html>

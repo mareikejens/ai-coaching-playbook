@@ -24,7 +24,8 @@ frameworks/
 templates/
 ├── intake-survey.md       pre-session questions (an online version lives in a separate repo)
 ├── session-01-agenda.md   foundation session, with prep checklist
-└── session-recap.md       living recap doc per coachee
+├── session-recap.md       living recap doc per coachee
+└── master-deck.html       session 1 slides in HTML: 14 core + 12 optional, placeholders, speaker notes
 prompts/
 └── starter-prompts.md     skill creation, voice skill, handover, simplest plan first
 lessons-learnt.md          emotional blockers, what clicks, what doesn't, rules that held up
