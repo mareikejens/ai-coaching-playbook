@@ -4,7 +4,7 @@ Send this before session 1, so the first session starts with building, not with 
 
 ## Ready-made online version
 
-A branded web survey with conditional logic, hosted on GitHub Pages and backed by a private Google Form, lives in its own repo: **[mareikejens/coaching](https://github.com/mareikejens/coaching)**. Fork it, follow the setup steps in its README, and replace the branding. No answers are stored in the repo.
+A web survey with conditional logic, one static HTML page backed by a private Google Form, is in **[survey/](survey/)**. Follow the setup steps in its README, then set your name, email and colours. No answers are stored in the page or the repo that hosts it. The web version is a shorter cut of the questions below.
 
 ## Questions (copy into any form tool)
 

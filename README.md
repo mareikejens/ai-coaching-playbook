@@ -22,10 +22,12 @@ frameworks/
 ├── models-vs-harness.md   what a model is, what the tool around it is, open vs. closed
 └── use-case-finder.md     40-minute exercise: from "my week" to an AI map
 templates/
-├── intake-survey.md       pre-session questions (an online version lives in a separate repo)
+├── intake-survey.md       pre-session questions, copy into any form tool
+├── survey/                ready-made web survey: one HTML page plus a private Google Form
 ├── session-01-agenda.md   foundation session, with prep checklist
 ├── session-recap.md       living recap doc per coachee
-└── master-deck.html       session 1 slides in HTML: 16 core + 16 optional, placeholders, speaker notes
+├── master-deck.html       session 1 slides in HTML: 16 core + 16 optional, placeholders, speaker notes
+└── deck-stage.js          slide engine the deck runs on, keep it next to the deck
 prompts/
 └── starter-prompts.md     skill creation, voice skill, handover, simplest plan first
 lessons-learnt.md          emotional blockers, what clicks, what doesn't, rules that held up
@@ -51,10 +53,6 @@ lessons-learnt.md          emotional blockers, what clicks, what doesn't, rules 
 ## Keeping it current
 
 If you use this playbook and something is out of date, open an issue or a pull request.
-
-## Related
-
-- Online intake survey (static page plus private Google Form): [mareikejens/coaching](https://github.com/mareikejens/coaching)
 
 ## License
 
