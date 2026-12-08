@@ -7,7 +7,7 @@ Use it as a default, not a script. Shorter engagements (three sessions) compress
 | # | Session | What gets built | Output | Homework |
 |---|---|---|---|---|
 | 0 | **Intake** (async) | [Pre-session survey](../templates/intake-survey.md) | Their tools, real prompts, goals | Fill in the survey, send real examples |
-| 1 | **Foundation** | How models work, model vs. harness, the [four stages](four-stages.md), [context in layers](context-layers.md), privacy settings, setup review | Shared vocabulary, first root file written live | Finish the setup, move every recurring topic into a Project |
+| 1 | **Foundation** | How models work, model vs. harness, the [four stages](four-stages.md), [context in layers](context-layers.md), privacy settings, setup review | Shared vocabulary, setup reviewed | Finish the setup, move every recurring topic into a Project |
 | 2 | **Context and first project** | Personal context files, first real use case end to end | Context files in one folder they control, one Project running | Use it daily, note what goes wrong |
 | 3 | **Personal AI operating system** | Which tool for which job (and which data), connectors, the routing logic | A simple map: tools, data homes, rules | Connect one system (Drive, mail or calendar) |
 | 4 | **Skills and scheduled tasks** | Turn recurring prompts into skills, then put the trusted ones on a schedule | Two or three skills they actually use, e.g. a voice skill | Use each skill three times and give feedback to the AI |

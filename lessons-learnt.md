@@ -1,6 +1,6 @@
 # Lessons learnt
 
-From about 20 one-to-one coaching engagements and one workshop cohort in 2026, mostly with senior professionals: directors, team leads, executive assistants, programme officers, independent consultants. All examples are anonymised.
+From about 20 one-to-one coaching engagements and one workshop cohort in 2026, mostly with senior professionals in corporates, non-profits and independent practice. All examples are anonymised.
 
 **The short version:** the barrier is rarely technical. It's courage, time and "unknown unknowns". Most people use a small fraction of what their tools already can do, and the reason is emotional more often than skill.
 
@@ -17,7 +17,7 @@ From about 20 one-to-one coaching engagements and one workshop cohort in 2026, m
 | **Giving up after one try** | "I try something, it doesn't work, I give up." | Teach iteration as the method, not as failure: the first version is 80%, feedback gets it the rest of the way. "Message me before you give up." |
 | **Privacy and compliance anxiety** | "My calendar is my sanctuary." "What if the connector exposes donor data?" | Take it seriously and make it concrete: what data, which tool, what the contract says. Start with least access (one folder). A clear rule beats vague fear in both directions. |
 | **Fear of unseen permissions** | "I don't code, it might do more than I can control." | Approval gates: simplest plan first, nothing sent without a human. Show where permissions live. Skipping the coding tools is fine for most people. |
-| **Time scarcity** | A client "kidnaps" the time block. Sessions get cut to 30 minutes. | Homework under 30 minutes. Build in the session, not between sessions. Keep gaps under two weeks: after three weeks, skills are gone from memory. |
+| **Time scarcity** | A client "kidnaps" the time block. Sessions get cut to 30 minutes. | Homework under 30 minutes. Build in the session, not between sessions. Keep gaps under two weeks: in my experience, after three weeks most of it is gone. |
 | **Perfectionism** | Wants pixel-exact slides, rejects 90% output. | Pick use cases where 80% is a win. Be honest about what AI is still bad at (see below), so perfectionists don't burn out on the wrong task. |
 | **Disillusioned before starting** | "What do I even need this for?" Too many tools feel like a ring of 15 car keys, the newsletter flood overwhelms. | Don't sell AI. Start with their most annoying recurring task and one tool. |
 | **Guilt about "cheating"** | Using AI for private things, like kids' homework, feels like something you can't say out loud. | Normalise it. Private, low-stakes use is the best training ground before taking it into the organisation. |
@@ -31,13 +31,13 @@ From about 20 one-to-one coaching engagements and one workshop cohort in 2026, m
 - **"Just tell it to turn this conversation into a skill."** Removes the blank-page effort of building skills.
 - **The word "inherits."** Global → project → prompt. One word gave several people the mental model they lacked.
 - **Intern vs. senior hire.** Workflow = you give the steps. Agent = you give the goal. Managers get it instantly because it maps onto delegation they already do.
-- **"If it's specific enough for Zapier, automate it. If it's fuzzy, it's a skill."** Removes the false belief that skills must be perfectly repeatable.
+- **"If you can write it as fixed rules, automate it. If it's fuzzy, it's a skill."** Removes the false belief that skills must be perfectly repeatable.
 - **The AI helps design its own setup.** When the model asks "should this go in your global file?", people realise they can ask it how to organise their context.
-- **Knowing the limits.** Explaining that language models string words together and can't really see a slide or reliably calculate gave people permission to stop forcing those tasks.
+- **Knowing the limits.** Explaining that language models judge visual layout poorly and do mental arithmetic badly (ask them to use code for numbers) gave people permission to stop forcing those tasks.
 - **The AI mirroring something true.** When the model, reading their new context files, describes them accurately, the files suddenly feel real. Ask "who am I?" right after writing them.
 - **The AI admitting gaps.** A briefing skill that flagged what it couldn't find earned more trust than a polished one. Build "say what you don't know" into every skill.
 - **Skills are verbs, projects are topics.** A simpler version of the project vs. skill distinction.
-- **The portable setup as personal insurance.** One coachee, a climber, called her context files her "harness": worth gold if her current tool disappears in four months.
+- **The portable setup as personal insurance.** One coachee called her context files her "harness", a climbing image: worth gold if her current tool disappears in four months.
 - **Plain analogies for technical bits.** An API key as a prepaid wall socket got a non-coder through her first working automation.
 - **Voice input.** "Much faster than typing." Once people dictate, the context they give gets much richer. (See the caveat on languages below.)
 - **Something surviving a move.** A skill migrated from one tool to another with its tone intact showed that context is portable.
@@ -46,7 +46,7 @@ From about 20 one-to-one coaching engagements and one workshop cohort in 2026, m
 
 - **Slide generation.** Turning content into well-formatted decks disappointed in every engagement. Use AI for the storyline and content, keep the formatting human (or use a fixed template).
 - **Calculations in prompts.** Invoices and numbers came out wrong. Anything deterministic belongs in a template, a spreadsheet formula or code.
-- **A compliant setup that is inconvenient.** A two-tool architecture (one tool for regulated client data, one for everything else) was abandoned within six weeks. The compliant path has to be the easy path, or people drift back.
+- **A compliant setup that is inconvenient.** Two-tool setups (one tool for regulated client data, one for everything else) tend to get abandoned. The compliant path has to be the easy path, or people drift back.
 - **Scheduled automations, early on.** They failed when the person didn't yet trust the underlying skill, or when the computer had to be on.
 - **AI-drafted outreach that sounds sterile.** Some people prefer their own template plus manual edits. That's fine.
 - **Setup friction eating the session.** Team-plan admin settings, missing paid plans, connectors needing an app restart. Check access before the session.
