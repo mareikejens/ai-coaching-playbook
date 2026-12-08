@@ -42,5 +42,3 @@ Jane Doe, programme director at a foundation.
 - **Edit where it's comfortable.** Writing in Google Docs is fine. Export to `.md` and upload that. Same content, two surfaces.
 - **Sync cadence:** every two weeks, or right away when a new client or project starts, your voice or positioning changes, or the model keeps getting you wrong. Block 15 minutes.
 - **Clean memory.** If the tool has a memory feature, review it regularly and delete what it misremembered.
-
-Templates: [root file](../prompts-and-setup/root-file-template.md), [prompt to build your context files](../prompts-and-setup/build-your-context-prompt.md).

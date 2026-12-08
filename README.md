@@ -4,7 +4,7 @@ Frameworks, templates and lessons from a year of one-to-one AI coaching for seni
 
 **Who it's for:** coaches, trainers and internal AI champions who help non-technical people go from "I chat with it sometimes" to a personal AI setup they own and run themselves.
 
-**What it isn't:** a tool tutorial. Product names and menus change every few weeks. This playbook teaches the mental models that survive those changes, plus a dated setup checklist.
+**What it isn't:** a tool tutorial. Product names and menus change every few weeks. This playbook teaches the mental models that survive those changes.
 
 ## Start here
 
@@ -26,9 +26,6 @@ templates/
 ├── session-01-agenda.md   foundation session, with prep checklist
 └── session-recap.md       living recap doc per coachee
 prompts-and-setup/
-├── setup-guide.md         tool-neutral setup checklist (dated, refresh quarterly)
-├── root-file-template.md  the "how to work with me" file
-├── build-your-context-prompt.md
 └── starter-prompts.md     skill creation, voice skill, handover, simplest plan first
 lessons-learnt.md          emotional blockers, what clicks, what doesn't, rules that held up
 ```
@@ -52,7 +49,7 @@ lessons-learnt.md          emotional blockers, what clicks, what doesn't, rules 
 
 ## Keeping it current
 
-Files that name tools or features carry a "last checked" date. If you use this playbook and something is out of date, open an issue or a pull request.
+If you use this playbook and something is out of date, open an issue or a pull request.
 
 ## Related
 
