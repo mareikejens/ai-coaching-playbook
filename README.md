@@ -17,7 +17,7 @@ Frameworks, templates and lessons from a year of one-to-one AI coaching for seni
 ```
 frameworks/
 ├── coaching-arc.md        3 to 6 sessions, what each one builds
-├── four-stages.md         prompt → workflow → automation → agent
+├── four-stages.md         prompt · workflow · automation · agent
 ├── context-layers.md      root file, personal, project, skills, outputs
 ├── models-vs-harness.md   what a model is, what the tool around it is, open vs. closed
 └── use-case-finder.md     40-minute exercise: from "my week" to an AI map
@@ -41,7 +41,7 @@ lessons-learnt.md          emotional blockers, what clicks, what doesn't, rules 
 4. **Build in every session,** on the person's real work.
 5. **The blockers are mostly emotional:** shame, self-blame, time, privacy fear. Address them directly.
 
-## What changed in 2026, and what it means for coaching
+## What changed in 2026, and what it means for coaching (as of December 2026)
 
 - **Automation is built into the assistants now.** Scheduled and triggered tasks run natively. Third-party automation tools are for deterministic, cross-system flows, not the default.
 - **From prompting to delegating.** Background agents mean the key skill is writing a clear brief, setting checkpoints and reviewing output.
