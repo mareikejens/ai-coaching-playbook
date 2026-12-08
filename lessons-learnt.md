@@ -4,6 +4,15 @@ From about 20 one-to-one coaching engagements and one workshop cohort in 2026, m
 
 **The short version:** the barrier is rarely technical. It's courage, time and "unknown unknowns". Most people use a small fraction of what their tools already can do, and the reason is emotional more often than skill.
 
+## The coach's job, in two parts
+
+I came to see the job less as teaching tools and more as two things:
+
+1. **A safe space to experiment.** Somewhere people can try things, break things and ask the "dumb" questions they would never ask a colleague. Most blockers below are emotional, so the room matters more than the curriculum.
+2. **Accountability.** Think personal trainer, not course. People know they should practise. What they lack is someone who expects them to show up having tried. The session rhythm and the homework check-in do most of that work.
+
+That is also why I set a high price point. Paying a real amount is a commitment: it makes people protect the time, show up prepared and push through the first frustration.
+
 ## 1. Emotional blockers, and what helps
 
 | Blocker | What it sounds like | What helps |
