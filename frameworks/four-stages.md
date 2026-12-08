@@ -48,9 +48,9 @@ With coding agents (Claude Code, Codex, Lovable and similar) you give the goal "
 
 ## What changed in 2026
 
-- **Automation is now built in.** The major assistants schedule and trigger work themselves (daily, on an event, while your computer is off). Make, Zapier and n8n are no longer the default step 3. Keep them for flows that must be deterministic, span many systems, run at high volume, or need an audit trail.
+- **Automation is now built in.** The major assistants schedule and trigger work themselves (daily or on an event). Cloud-run tasks keep going while your computer is off; tasks scheduled in a desktop app only run while it is on. Make, Zapier and n8n are no longer the default step 3. Keep them for flows that must be deterministic, span many systems, run at high volume, or need an audit trail.
 - **Heuristic:** if the task is specific enough for Zapier, automate it with a deterministic tool. If it's fuzzy, it's a skill.
-- **Automation and agent are converging** into "delegated work": background agents that run for a while, check in, and hand back a result. The skill this needs is delegation: writing a clear brief, setting checkpoints, reviewing the output. Managers already know this from working with people. The intern (give the steps) vs. senior hire (give the goal) analogy lands well.
+- **Automation and agent are converging** into "delegated work": background agents that run for a while, check in, and hand back a result. The skill this needs is delegation: writing a clear brief, setting checkpoints, reviewing the output. Managers already know this from working with people. The junior (give the steps) vs. senior (give the goal) analogy lands well.
 
 ## Exercise
 
