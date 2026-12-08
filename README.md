@@ -56,6 +56,6 @@ If you use this playbook and something is out of date, open an issue or a pull r
 
 ## License
 
-Content is licensed under [CC BY 4.0](LICENSE): share and adapt freely, including commercially, as long as you credit the source.
+Content is licensed under [CC BY 4.0](LICENSE): share and adapt freely, including commercially.
 
 Created by Mareike Jens, [mareikejens.com](https://mareikejens.com).
