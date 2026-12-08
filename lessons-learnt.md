@@ -1,6 +1,6 @@
 # Lessons learnt
 
-From about 20 one-to-one coaching engagements and one workshop cohort in 2026, mostly with senior professionals in corporates, non-profits and independent practice. All examples are anonymised.
+From more than 50 one-to-one coaching sessions and one workshop cohort in 2026, mostly with senior professionals in corporates, non-profits and independent practice. All examples are anonymised.
 
 **The short version:** the barrier is rarely technical. It's courage, time and "unknown unknowns". Most people use a small fraction of what their tools already can do, and the reason is emotional more often than skill.
 
